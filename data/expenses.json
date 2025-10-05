@@ -1,0 +1,16 @@
+[
+  {
+    "id": "dcacfda8-5662-4b76-b8e5-b5230a638c46",
+    "amountCents": 10000,
+    "category": "Food",
+    "note": "Lunch",
+    "dateISO": "2025-10-03"
+  },
+  {
+    "id": "4e6866ef-f5d1-4ce2-b24e-de8ae721d631",
+    "amountCents": 5000,
+    "category": "Transport",
+    "note": "Metro",
+    "dateISO": "2025-10-03"
+  }
+]
